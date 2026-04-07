@@ -346,6 +346,74 @@ h3 {
     font-size: 0.63rem;
 }
 
+.hero-buy-now {
+    --green: #1bfd9c;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    outline: none;
+    border: 2px solid var(--green);
+    border-radius: 0.6em;
+    overflow: hidden;
+    vertical-align: middle;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4em;
+    letter-spacing: 0.06em;
+    padding: 0.7em 2.7em;
+    text-transform: uppercase;
+    color: var(--green);
+    background:
+        linear-gradient(
+            to right,
+            rgba(27, 253, 156, 0.1) 1%,
+            transparent 40%,
+            transparent 60%,
+            rgba(27, 253, 156, 0.1) 100%
+        );
+    box-shadow:
+        inset 0 0 10px rgba(27, 253, 156, 0.4),
+        0 0 9px 3px rgba(27, 253, 156, 0.1);
+    transition: all 0.3s;
+}
+
+.hero-buy-now::before {
+    content: "";
+    position: absolute;
+    left: -4em;
+    top: 0;
+    width: 4em;
+    height: 100%;
+    background:
+        linear-gradient(
+            to right,
+            transparent 1%,
+            rgba(27, 253, 156, 0.1) 40%,
+            rgba(27, 253, 156, 0.1) 60%,
+            transparent 100%
+        );
+    transition: transform 0.4s ease-in-out;
+}
+
+.hero-buy-now:hover {
+    color: #82ffc9;
+    box-shadow:
+        inset 0 0 10px rgba(27, 253, 156, 0.6),
+        0 0 9px 3px rgba(27, 253, 156, 0.2);
+}
+
+.hero-buy-now:hover::before {
+    transform: translateX(15em);
+}
+
+.hero-buy-now:active {
+    transform: translateY(1px);
+}
+
 .learn-more {
     position: relative;
     display: inline-block;
@@ -1099,27 +1167,6 @@ h3 {
 
     .hero__actions .button {
         width: auto;
-    }
-
-    .hero__actions .learn-more {
-        padding: 1.05em 1.5em;
-        font-size: 0.86rem;
-        min-width: 160px;
-    }
-
-    .hero__actions .learn-more::before {
-        box-shadow: 0 0 0 2px #ccd6dd, 0 0.45em 0 0 #ffffff;
-        transform: translate3d(0, 0.45em, -1em);
-    }
-
-    .hero__actions .learn-more:hover::before {
-        box-shadow: 0 0 0 2px #ccd6dd, 0 0.35em 0 0 #ffffff;
-        transform: translate3d(0, 0.35em, -1em);
-    }
-
-    .hero__actions .learn-more:active::before {
-        box-shadow: 0 0 0 2px #ccd6dd, 0 0 0 #ffffff;
-        transform: translate3d(0, 0, -1em);
     }
 
     .hero__stats {
