@@ -414,6 +414,12 @@ h3 {
     transform: translateY(1px);
 }
 
+.hero-buy-now--compact {
+    padding: 0.65em 1.45em;
+    font-size: 13px;
+    line-height: 1.2em;
+}
+
 .learn-more {
     position: relative;
     display: inline-block;
@@ -1414,12 +1420,17 @@ h3 {
         padding: 0 12px;
     }
 
-    .mobile-bar .learn-more {
+    .mobile-bar .hero-buy-now {
         min-height: 40px;
         width: 100%;
         display: flex;
         align-items: center;
         justify-content: center;
+    }
+
+    .mobile-bar .hero-buy-now::before {
+        left: -3.2em;
+        width: 3.2em;
     }
 
     body {
