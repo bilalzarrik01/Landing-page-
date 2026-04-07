@@ -1094,15 +1094,32 @@ h3 {
 
     .hero__actions {
         flex-direction: column;
-        align-items: stretch;
+        align-items: center;
     }
 
     .hero__actions .button {
-        width: 100%;
+        width: auto;
     }
 
     .hero__actions .learn-more {
-        width: 100%;
+        padding: 1.05em 1.5em;
+        font-size: 0.86rem;
+        min-width: 160px;
+    }
+
+    .hero__actions .learn-more::before {
+        box-shadow: 0 0 0 2px #ccd6dd, 0 0.45em 0 0 #ffffff;
+        transform: translate3d(0, 0.45em, -1em);
+    }
+
+    .hero__actions .learn-more:hover::before {
+        box-shadow: 0 0 0 2px #ccd6dd, 0 0.35em 0 0 #ffffff;
+        transform: translate3d(0, 0.35em, -1em);
+    }
+
+    .hero__actions .learn-more:active::before {
+        box-shadow: 0 0 0 2px #ccd6dd, 0 0 0 #ffffff;
+        transform: translate3d(0, 0, -1em);
     }
 
     .hero__stats {
